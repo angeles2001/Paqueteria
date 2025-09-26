@@ -74,10 +74,14 @@ body {
    text-align: center;
  }
   
- .banner h1 {
-   font-size: 50px;
+ .banner h1,h1{
+   font-size:60px;
    color: #ff471a;
    margin-bottom: 10px;
+ }
+ p{
+  font-size:20px;
+  color: black;
  }
   
  .banner p {
@@ -107,16 +111,25 @@ body {
    border: 1px solid #ff471a;
  }
  .button{
-    width: 400%;
+    width: 100%;
     background-color: #ff471a;
     color: white;
     cursor: pointer;
     border: none;
     font-weight: bold;
-    
-    
-
-    
 }
-
+form,h1{
+  display: flex; 
+    align-items: center;
+    justify-content: center;
+    padding: 0.99%;
+}
+p{
+  color: #ff471a;
+  text-align: center;
+}
+.msnError{
+  background-color: black;
+  color: darkgoldenrod;
+}
   

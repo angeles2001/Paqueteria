@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,47 +8,57 @@
   <link rel="stylesheet" href="css/style.css">
   <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
 </head>
+
 <body>
- 
+
   <!-- Encabezado -->
-   
+
   <header>
     <div class="logo">
-        <img src="img/logo.png" alt="uShip" width="100">
+      <img src="img/logo.png" alt="uShip" width="100">
     </div>
 
-        <div class="navbar">
-        <a href="#inicio" title="Ir a Inicio">Inicio</a>
-        <a href="#nacional" title="Ir a sección de nacional">Nacional</a>
-        <a href="#internacional" title="Ir a sección de internacional">Internacional</a>
-        <a href="#noticias" title="Ir a sección de noticias">Noticias</a>
-        <a href="#contacto" title="Contacto">Contacto</a>
+    <div class="navbar">
+      <a href="index.html" title="Ir a Inicio">Inicio</a>
+      <a href="nacional.html" title="Ir a sección de nacional">Nacional</a>
+      <a href="internacional.html" title="Ir a sección de internacional">Internacional</a>
+      <a href="#noticias" title="Ir a sección de noticias">Noticias</a>
+      <a href="contacto.html" title="Contacto">Contacto</a>
     </div>
     <div class="menu">
-      <a href="#">Seguimiento</a>
+      <a href="seguimiento.html">Seguimiento</a>
       <a href="#">Login</a>
     </div>
   </header>
- 
-   <!-- cuadrado de seleción de tipo-->
-   <section class="banner">
+
+  <!-- cuadrado de seleción de tipo-->
+  <section class="banner">
     <h1>uShip</h1>
     <p>Tus envíos rápidos y seguros</p>
- 
-    <div class="formulario">
-      <label for="origen">SELECCIONE TIPO DE ENVÍO<br>Origen de su envío</label>
-      <select id="origen"></select>
- 
-      <label for="peso"><br>Peso de su paquete</label>
-      <select id="peso"></select>
-    </div>
-    <div class="boton">
-        <button id="Calcular" class="button">Calcular</button>
+
+    <div>
+
+      <div class="formulario">
+        <select class="caja-select" name="origen" id="origen">
+          <option value="">Selecciona un destino</option>
+        </select>
+      </div>
+      <div class="formulario">
+        <select class="caja-select" name="peso" id="peso">
+          <option value="">Selecciona un peso</option>
+        </select>
+      </div>
+
+    <!-- <div class="boton">
+      <button id="Calcular" class="button">Calcular</button>
+    </div> -->
+
+    <p id="resultadoSelect" class="button"></p>
     </div>
   </section>
- 
-  <script src="js/script.js"></script>
- 
+
+  <script src="js/index.js"></script>
+
 </body>
+
 </html>
- 

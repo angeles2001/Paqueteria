@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/style3.css">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.png" alt="uShip" width="100">
+        </div>
+
+        <div class="navbar">
+            <a href="index.html" title="Ir a Inicio">Inicio</a>
+            <a href="nacional.html" title="Ir a sección de nacional">Nacional</a>
+            <a href="internacional.html" title="Ir a sección de internacional">Internacional</a>
+            <a href="#noticias" title="Ir a sección de noticias">Noticias</a>
+            <a href="contacto.html" title="Contacto">Contacto</a>
+        </div>
+        <div class="menu">
+            <a href="seguimiento.html">Seguimiento</a>
+            <a href="#">Login</a>
+        </div>
+    </header>
+    <div id="contacto">
+        <h1>Ponte en contacto con nosotros</h1>
+        <form action="#" method="get" id="formulario" class="caja">
+            <fieldset>
+                <p>
+                    <label for="nombre">Nombre:</label>
+                </p>
+                <p>
+                    <input type="text" name="nombre" id="nombre" class="entrada">
+                </p>
+                <p class="msnError" id="errorN"></p>
+                <p>
+                    <label for="apellido">Apellido:</label>
+                </p>
+                <p>
+                    <input type="text" name="apellido" id="apellido" class="entrada">
+                </p>
+                <p>
+                    <label for="telefono">Teléfono:</label>
+                </p>
+                <p>
+                    <input type="text" name="telefono" id="telefono" class="entrada">
+                </p>
+                <p class="msnError" id="errorT"></p>
+                <p>
+                    <label for="email">Email:</label>
+                </p>
+                <p>
+                    <input type="email" name="email" id="email" class="entrada">
+                </p>
+                <p class="msnError" id="errorE"></p>
+                <p>
+                    <label for="mensaje">Mensaje:</label>
+                </p>
+                <p>
+                    <textarea name="mensaje" id="mensaje" class="entrada" rows="3" cols="15"></textarea>
+                </p>
+                <p>
+                    <input type="submit" name="enviar" value="Enviar formulario" class="button">
+                    <input type="reset" class="button" value="Borrar">
+                </p>
+
+            </fieldset>
+        </form>
+
+
+    </div>
+
+    <script src="js/contacto.js"></script>
+
+</body>
+
+</html>

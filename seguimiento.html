@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguimiento</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <header class="cabecera centrar">
+        <div class="logo">
+            <img src="img/logo.png" alt="uShip" width="100">
+        </div>
+
+        <div class="navbar">
+            <a href="index.html" title="Ir a Inicio">Inicio</a>
+            <a href="nacional.html" title="Ir a sección de nacional">Nacional</a>
+            <a href="internacional.html" title="Ir a sección de internacional">Internacional</a>
+            <a href="#noticias" title="Ir a sección de noticias">Noticias</a>
+            <a href="contacto.html" title="Contacto">Contacto</a>
+        </div>
+        <div class="menu">
+            <a href="seguimiento.html">Seguimiento</a>
+            <a href="#">Login</a>
+        </div>
+    </header>
+
+    <h1>uShip</h1>
+    <p>Tus envíos rápidos y seguros</p>
+
+    <div class="fondo-transparencia caja-seguimiento margen-arriba ">
+        <p class="form-group">
+            <label for="seguimiento">Número de Seguimiento:</label>
+            <input type="text" name="seguimiento" id="seguimiento">
+        </p>
+
+        <p class="seguimientoError marcador-rojo msn"></p>
+
+        <button id="consultar" class="button">Consultar Seguimiento</button>
+
+
+
+        <script src="js/seguimiento.js"></script>
+    </div>
+</body>
+
+</html>
